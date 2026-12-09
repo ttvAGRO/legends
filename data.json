@@ -1,5 +1,76 @@
 {
   "channel": "agro_sa",
-  "updated": null,
-  "viewers": {}
+  "updated": "2026-12-09T00:23:08.776Z",
+  "viewers": {
+    "8warm": {
+      "name": "8warm",
+      "streak": 80,
+      "best": 80,
+      "at": "2026-12-09T00:23:08.186Z",
+      "source": "manual"
+    },
+    "forbetter_": {
+      "name": "forbetter_",
+      "streak": 50,
+      "best": 50,
+      "at": "2026-12-09T00:23:08.253Z",
+      "source": "manual"
+    },
+    "tzeko1990": {
+      "name": "tzeko1990",
+      "streak": 50,
+      "best": 50,
+      "at": "2026-12-09T00:23:08.317Z",
+      "source": "manual"
+    },
+    "vmarvi": {
+      "name": "vmarvi",
+      "streak": 20,
+      "best": 20,
+      "at": "2026-12-09T00:23:08.383Z",
+      "source": "manual"
+    },
+    "abdullahqalt": {
+      "name": "abdullahqalt",
+      "streak": 7,
+      "best": 7,
+      "at": "2026-12-09T00:23:08.450Z",
+      "source": "manual"
+    },
+    "falyro": {
+      "name": "falyro",
+      "streak": 7,
+      "best": 7,
+      "at": "2026-12-09T00:23:08.515Z",
+      "source": "manual"
+    },
+    "uniik2142ow": {
+      "name": "uniik2142ow",
+      "streak": 5,
+      "best": 5,
+      "at": "2026-12-09T00:23:08.583Z",
+      "source": "manual"
+    },
+    "plstachio": {
+      "name": "plstachio",
+      "streak": 3,
+      "best": 3,
+      "at": "2026-12-09T00:23:08.649Z",
+      "source": "manual"
+    },
+    "1lian0": {
+      "name": "1lian0",
+      "streak": 3,
+      "best": 3,
+      "at": "2026-12-09T00:23:08.713Z",
+      "source": "manual"
+    },
+    "qn1n_": {
+      "name": "qn1n_",
+      "streak": 3,
+      "best": 3,
+      "at": "2026-12-09T00:23:08.776Z",
+      "source": "manual"
+    }
+  }
 }
