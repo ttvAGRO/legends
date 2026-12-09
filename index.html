@@ -70,9 +70,9 @@ a{color:var(--gold)}
 <div class="levels" aria-label="المستويات">
   <div><b>5</b><span>بداية</span></div>
   <div><b>10</b><span>حاضر دايم</span></div>
-  <div><b>25</b><span>VIP</span></div>
+  <div><b>25</b><span>نص الطريق</span></div>
   <div class="rec"><b>50</b><span>السجل</span></div>
-  <div class="rec"><b>75</b><span>قريب</span></div>
+  <div class="rec"><b>75</b><span>VIP</span></div>
   <div class="leg"><b>100</b><span>أسطورة</span></div>
 </div>
 
@@ -139,7 +139,7 @@ function findMe() {
   const next = LEVELS.find(l => l > v.streak);
   const prev = [...LEVELS].reverse().find(l => l <= v.streak) || 0;
   const pct = next ? Math.round(((v.streak - prev) / (next - prev)) * 100) : 100;
-  const goal = next ? `باقي لك <b>${ar(next - v.streak)}</b> بث على مستوى ${ar(next)}${next === 50 ? " (سجل الأساطير)" : next === 100 ? " (أسطورة)" : ""}` : "وصلت أعلى مستوى. أنت أسطورة!";
+  const goal = next ? `باقي لك <b>${ar(next - v.streak)}</b> بث على مستوى ${ar(next)}${next === 50 ? " (سجل الأساطير)" : next === 75 ? " (VIP)" : next === 100 ? " (أسطورة)" : ""}` : "وصلت أعلى مستوى. أنت أسطورة!";
   box.innerHTML = `<div style="display:flex;justify-content:space-between;align-items:center;gap:12px"><span class="name">${esc(v.name)}</span><span class="num">${FLAME}${v.streak}</span></div>
     <div class="bar"><i style="width:${pct}%"></i></div><p>${goal}</p>`;
 }
