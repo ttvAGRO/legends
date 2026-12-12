@@ -1,6 +1,6 @@
 {
   "channel": "agro_sa",
-  "updated": "2026-12-12T16:30:00.665Z",
+  "updated": "2026-12-12T18:59:46.829Z",
   "viewers": {
     "8warm": {
       "name": "8warm",
@@ -71,6 +71,13 @@
       "best": 3,
       "at": "2026-12-09T00:23:08.776Z",
       "source": "manual"
+    },
+    "no1ny": {
+      "name": "no1ny",
+      "streak": 7,
+      "best": 7,
+      "at": "2026-12-12T18:59:46.829Z",
+      "source": "chat"
     }
   }
 }
